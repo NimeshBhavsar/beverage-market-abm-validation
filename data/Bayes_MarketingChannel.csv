@@ -1,0 +1,379 @@
+Activity.Place.Segment,billboard.digitalmedia.none.printmedia.radio.tv
+commute away active elders,0.3822 0.4586 0.0127 0.0573 0.0892 0
+commute away aging upscale,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute away beginnings,0.0763 0.8728 0.0048 0.0048 0.0413 0
+commute away cash & careers,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away family focused,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away flush families,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute away flying solo,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away fortunes & families,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute away golden years,0.3822 0.4586 0.0127 0.0573 0.0892 0
+commute away jumbo families,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away leisure buffs,0.3822 0.4586 0.0127 0.0573 0.0892 0
+commute away mature rustics,0.3822 0.4586 0.0127 0.0573 0.0892 0
+commute away mature wealth,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute away middling singles,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away mixed middlers,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away mixed singles,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away modest means,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute away our turn,0.2727 0.6136 0.0227 0.0455 0.0455 0
+commute away taking hold,0.0763 0.8728 0.0048 0.0048 0.0413 0
+commute away transition time,0.2065 0.7055 0.0057 0.0096 0.0727 0
+commute away true blues,0.3158 0.5684 0.0053 0.0263 0.0842 0
+commute home active elders,0 0.603 0.0302 0.2261 0.1407 0
+commute home aging upscale,0 0.75 0.0125 0.1042 0.1333 0
+commute home beginnings,0 0.9233 0.0091 0.0151 0.0525 0
+commute home cash & careers,0 0.8483 0.0124 0.0345 0.1048 0
+commute home family focused,0 0.8483 0.0124 0.0345 0.1048 0
+commute home flush families,0 0.75 0.0125 0.1042 0.1333 0
+commute home flying solo,0 0.8483 0.0124 0.0345 0.1048 0
+commute home fortunes & families,0 0.75 0.0125 0.1042 0.1333 0
+commute home golden years,0 0.603 0.0302 0.2261 0.1407 0
+commute home jumbo families,0 0.8483 0.0124 0.0345 0.1048 0
+commute home leisure buffs,0 0.603 0.0302 0.2261 0.1407 0
+commute home mature rustics,0 0.603 0.0302 0.2261 0.1407 0
+commute home mature wealth,0 0.75 0.0125 0.1042 0.1333 0
+commute home middling singles,0 0.8483 0.0124 0.0345 0.1048 0
+commute home mixed middlers,0 0.8483 0.0124 0.0345 0.1048 0
+commute home mixed singles,0 0.8483 0.0124 0.0345 0.1048 0
+commute home modest means,0 0.75 0.0125 0.1042 0.1333 0
+commute home our turn,0 0.7258 0.0484 0.1613 0.0645 0
+commute home taking hold,0 0.9233 0.0091 0.0151 0.0525 0
+commute home transition time,0 0.8483 0.0124 0.0345 0.1048 0
+commute home true blues,0 0.75 0.0125 0.1042 0.1333 0
+commute workplace active elders,0 0.6857 0.0762 0.1714 0.0667 0
+commute workplace aging upscale,0 0.8308 0.0308 0.0769 0.0615 0
+commute workplace beginnings,0 0.9466 0.0207 0.0103 0.0224 0
+commute workplace cash & careers,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace family focused,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace flush families,0 0.8308 0.0308 0.0769 0.0615 0
+commute workplace flying solo,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace fortunes & families,0 0.8308 0.0308 0.0769 0.0615 0
+commute workplace golden years,0 0.6857 0.0762 0.1714 0.0667 0
+commute workplace jumbo families,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace leisure buffs,0 0.6857 0.0762 0.1714 0.0667 0
+commute workplace mature rustics,0 0.6857 0.0762 0.1714 0.0667 0
+commute workplace mature wealth,0 0.8308 0.0308 0.0769 0.0615 0
+commute workplace middling singles,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace mixed middlers,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace mixed singles,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace modest means,0 0.8308 0.0308 0.0769 0.0615 0
+commute workplace our turn,0 0.75 0.1111 0.1111 0.0278 0
+commute workplace taking hold,0 0.9466 0.0207 0.0103 0.0224 0
+commute workplace transition time,0 0.9 0.0293 0.0244 0.0463 0
+commute workplace true blues,0 0.8308 0.0308 0.0769 0.0615 0
+entertainment away active elders,0.2073 0.6218 0.0415 0.0933 0.0363 0
+entertainment away aging upscale,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment away beginnings,0.0327 0.9356 0.0123 0.0061 0.0133 0
+entertainment away cash & careers,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away family focused,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away flush families,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment away flying solo,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away fortunes & families,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment away golden years,0.2073 0.6218 0.0415 0.0933 0.0363 0
+entertainment away jumbo families,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away leisure buffs,0.2073 0.6218 0.0415 0.0933 0.0363 0
+entertainment away mature rustics,0.2073 0.6218 0.0415 0.0933 0.0363 0
+entertainment away mature wealth,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment away middling singles,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away mixed middlers,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away mixed singles,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away modest means,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment away our turn,0.129 0.7258 0.0645 0.0645 0.0161 0
+entertainment away taking hold,0.0327 0.9356 0.0123 0.0061 0.0133 0
+entertainment away transition time,0.0989 0.8448 0.0165 0.0137 0.0261 0
+entertainment away true blues,0.1653 0.7438 0.0165 0.0413 0.0331 0
+entertainment home active elders,0 0.2227 0.0267 0.1002 0.0156 0.6347
+entertainment home aging upscale,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment home beginnings,0 0.7272 0.0172 0.0143 0.0124 0.2289
+entertainment home cash & careers,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home family focused,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home flush families,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment home flying solo,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home fortunes & families,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment home golden years,0 0.2227 0.0267 0.1002 0.0156 0.6347
+entertainment home jumbo families,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home leisure buffs,0 0.2227 0.0267 0.1002 0.0156 0.6347
+entertainment home mature rustics,0 0.2227 0.0267 0.1002 0.0156 0.6347
+entertainment home mature wealth,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment home middling singles,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home mixed middlers,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home mixed singles,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home modest means,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment home our turn,0 0.4438 0.071 0.1183 0.0118 0.355
+entertainment home taking hold,0 0.7272 0.0172 0.0143 0.0124 0.2289
+entertainment home transition time,0 0.5574 0.0196 0.0272 0.0207 0.3752
+entertainment home true blues,0 0.3165 0.0127 0.0527 0.0169 0.6013
+entertainment workplace active elders,0 0.4829 0.1288 0.1449 0.0141 0.2294
+entertainment workplace aging upscale,0 0.6498 0.0578 0.0722 0.0144 0.2058
+entertainment workplace beginnings,0 0.8888 0.0466 0.0117 0.0063 0.0466
+entertainment workplace cash & careers,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace family focused,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace flush families,0 0.6498 0.0578 0.0722 0.0144 0.2058
+entertainment workplace flying solo,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace fortunes & families,0 0.6498 0.0578 0.0722 0.0144 0.2058
+entertainment workplace golden years,0 0.4829 0.1288 0.1449 0.0141 0.2294
+entertainment workplace jumbo families,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace leisure buffs,0 0.4829 0.1288 0.1449 0.0141 0.2294
+entertainment workplace mature rustics,0 0.4829 0.1288 0.1449 0.0141 0.2294
+entertainment workplace mature wealth,0 0.6498 0.0578 0.0722 0.0144 0.2058
+entertainment workplace middling singles,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace mixed middlers,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace mixed singles,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace modest means,0 0.6498 0.0578 0.0722 0.0144 0.2058
+entertainment workplace our turn,0 0.596 0.2119 0.106 0.0066 0.0795
+entertainment workplace taking hold,0 0.8888 0.0466 0.0117 0.0063 0.0466
+entertainment workplace transition time,0 0.8076 0.063 0.0263 0.0125 0.0906
+entertainment workplace true blues,0 0.6498 0.0578 0.0722 0.0144 0.2058
+fitness away active elders,0.452 0.2712 0.0791 0 0.1977 0
+fitness away aging upscale,0.402 0.3618 0.0352 0 0.201 0
+fitness away beginnings,0.124 0.7093 0.0407 0 0.126 0
+fitness away cash & careers,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away family focused,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away flush families,0.402 0.3618 0.0352 0 0.201 0
+fitness away flying solo,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away fortunes & families,0.402 0.3618 0.0352 0 0.201 0
+fitness away golden years,0.452 0.2712 0.0791 0 0.1977 0
+fitness away jumbo families,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away leisure buffs,0.452 0.2712 0.0791 0 0.1977 0
+fitness away mature rustics,0.452 0.2712 0.0791 0 0.1977 0
+fitness away mature wealth,0.402 0.3618 0.0352 0 0.201 0
+fitness away middling singles,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away mixed middlers,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away mixed singles,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away modest means,0.402 0.3618 0.0352 0 0.201 0
+fitness away our turn,0.3478 0.3913 0.1522 0 0.1087 0
+fitness away taking hold,0.124 0.7093 0.0407 0 0.126 0
+fitness away transition time,0.2846 0.4862 0.0415 0 0.1877 0
+fitness away true blues,0.402 0.3618 0.0352 0 0.201 0
+fitness home active elders,0 0.2094 0.1099 0 0.1832 0.4974
+fitness home aging upscale,0 0.292 0.0511 0 0.1946 0.4623
+fitness home beginnings,0 0.6334 0.0654 0 0.135 0.1661
+fitness home cash & careers,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home family focused,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home flush families,0 0.292 0.0511 0 0.1946 0.4623
+fitness home flying solo,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home fortunes & families,0 0.292 0.0511 0 0.1946 0.4623
+fitness home golden years,0 0.2094 0.1099 0 0.1832 0.4974
+fitness home jumbo families,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home leisure buffs,0 0.2094 0.1099 0 0.1832 0.4974
+fitness home mature rustics,0 0.2094 0.1099 0 0.1832 0.4974
+fitness home mature wealth,0 0.292 0.0511 0 0.1946 0.4623
+fitness home middling singles,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home mixed middlers,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home mixed singles,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home modest means,0 0.292 0.0511 0 0.1946 0.4623
+fitness home our turn,0 0.3704 0.2593 0 0.1235 0.2469
+fitness home taking hold,0 0.6334 0.0654 0 0.135 0.1661
+fitness home transition time,0 0.4591 0.0705 0 0.2128 0.2576
+fitness home true blues,0 0.292 0.0511 0 0.1946 0.4623
+fitness workplace active elders,0 0.3416 0.3986 0 0.1246 0.1352
+fitness workplace aging upscale,0 0.518 0.2014 0 0.1439 0.1367
+fitness workplace beginnings,0 0.7342 0.1685 0 0.0652 0.0321
+fitness workplace cash & careers,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace family focused,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace flush families,0 0.518 0.2014 0 0.1439 0.1367
+fitness workplace flying solo,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace fortunes & families,0 0.518 0.2014 0 0.1439 0.1367
+fitness workplace golden years,0 0.3416 0.3986 0 0.1246 0.1352
+fitness workplace jumbo families,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace leisure buffs,0 0.3416 0.3986 0 0.1246 0.1352
+fitness workplace mature rustics,0 0.3416 0.3986 0 0.1246 0.1352
+fitness workplace mature wealth,0 0.518 0.2014 0 0.1439 0.1367
+fitness workplace middling singles,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace mixed middlers,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace mixed singles,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace modest means,0 0.518 0.2014 0 0.1439 0.1367
+fitness workplace our turn,0 0.3564 0.5545 0 0.0495 0.0396
+fitness workplace taking hold,0 0.7342 0.1685 0 0.0652 0.0321
+fitness workplace transition time,0 0.6142 0.2097 0 0.1186 0.0574
+fitness workplace true blues,0 0.518 0.2014 0 0.1439 0.1367
+hygiene away active elders,0 0.7094 0.0887 0.133 0.069 0
+hygiene away aging upscale,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene away beginnings,0 0.9466 0.0233 0.0078 0.0224 0
+hygiene away cash & careers,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away family focused,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away flush families,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene away flying solo,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away fortunes & families,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene away golden years,0 0.7094 0.0887 0.133 0.069 0
+hygiene away jumbo families,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away leisure buffs,0 0.7094 0.0887 0.133 0.069 0
+hygiene away mature rustics,0 0.7094 0.0887 0.133 0.069 0
+hygiene away mature wealth,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene away middling singles,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away mixed middlers,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away mixed singles,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away modest means,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene away our turn,0 0.7606 0.1268 0.0845 0.0282 0
+hygiene away taking hold,0 0.9466 0.0233 0.0078 0.0224 0
+hygiene away transition time,0 0.9022 0.033 0.0183 0.0465 0
+hygiene away true blues,0 0.8438 0.0352 0.0586 0.0625 0
+hygiene home active elders,0 0.5252 0.1182 0.2954 0.0613 0
+hygiene home aging upscale,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene home beginnings,0 0.9114 0.0403 0.0224 0.0259 0
+hygiene home cash & careers,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home family focused,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home flush families,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene home flying solo,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home fortunes & families,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene home golden years,0 0.5252 0.1182 0.2954 0.0613 0
+hygiene home jumbo families,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home leisure buffs,0 0.5252 0.1182 0.2954 0.0613 0
+hygiene home mature rustics,0 0.5252 0.1182 0.2954 0.0613 0
+hygiene home mature wealth,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene home middling singles,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home mixed middlers,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home mixed singles,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home modest means,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene home our turn,0 0.596 0.1788 0.1987 0.0265 0
+hygiene home taking hold,0 0.9114 0.0403 0.0224 0.0259 0
+hygiene home transition time,0 0.8413 0.0554 0.0513 0.052 0
+hygiene home true blues,0 0.7287 0.0547 0.1518 0.0648 0
+hygiene workplace active elders,0 0.5199 0.2599 0.1949 0.0253 0
+hygiene workplace aging upscale,0 0.7448 0.1241 0.1034 0.0276 0
+hygiene workplace beginnings,0 0.8876 0.0873 0.0146 0.0105 0
+hygiene workplace cash & careers,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace family focused,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace flush families,0 0.7448 0.1241 0.1034 0.0276 0
+hygiene workplace flying solo,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace fortunes & families,0 0.7448 0.1241 0.1034 0.0276 0
+hygiene workplace golden years,0 0.5199 0.2599 0.1949 0.0253 0
+hygiene workplace jumbo families,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace leisure buffs,0 0.5199 0.2599 0.1949 0.0253 0
+hygiene workplace mature rustics,0 0.5199 0.2599 0.1949 0.0253 0
+hygiene workplace mature wealth,0 0.7448 0.1241 0.1034 0.0276 0
+hygiene workplace middling singles,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace mixed middlers,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace mixed singles,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace modest means,0 0.7448 0.1241 0.1034 0.0276 0
+hygiene workplace our turn,0 0.5243 0.3495 0.1165 0.0097 0
+hygiene workplace taking hold,0 0.8876 0.0873 0.0146 0.0105 0
+hygiene workplace transition time,0 0.8246 0.1207 0.0335 0.0212 0
+hygiene workplace true blues,0 0.7448 0.1241 0.1034 0.0276 0
+interactions away active elders,0 0.5333 0.3111 0 0.1556 0
+interactions away aging upscale,0 0.7059 0.1373 0 0.1569 0
+interactions away beginnings,0 0.8433 0.0968 0 0.0599 0
+interactions away cash & careers,0 0.7546 0.1288 0 0.1166 0
+interactions away family focused,0 0.7546 0.1288 0 0.1166 0
+interactions away flush families,0 0.7059 0.1373 0 0.1569 0
+interactions away flying solo,0 0.7546 0.1288 0 0.1166 0
+interactions away fortunes & families,0 0.7059 0.1373 0 0.1569 0
+interactions away golden years,0 0.5333 0.3111 0 0.1556 0
+interactions away jumbo families,0 0.7546 0.1288 0 0.1166 0
+interactions away leisure buffs,0 0.5333 0.3111 0 0.1556 0
+interactions away mature rustics,0 0.5333 0.3111 0 0.1556 0
+interactions away mature wealth,0 0.7059 0.1373 0 0.1569 0
+interactions away middling singles,0 0.7546 0.1288 0 0.1166 0
+interactions away mixed middlers,0 0.7546 0.1288 0 0.1166 0
+interactions away mixed singles,0 0.7546 0.1288 0 0.1166 0
+interactions away modest means,0 0.7059 0.1373 0 0.1569 0
+interactions away our turn,0 0.5294 0.4118 0 0.0588 0
+interactions away taking hold,0 0.8433 0.0968 0 0.0599 0
+interactions away transition time,0 0.7546 0.1288 0 0.1166 0
+interactions away true blues,0 0.7059 0.1373 0 0.1569 0
+interactions home active elders,0 0.2094 0.2199 0 0.0733 0.4974
+interactions home aging upscale,0 0.3125 0.1094 0 0.0833 0.4948
+interactions home beginnings,0 0.6435 0.1329 0 0.0549 0.1688
+interactions home cash & careers,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home family focused,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home flush families,0 0.3125 0.1094 0 0.0833 0.4948
+interactions home flying solo,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home fortunes & families,0 0.3125 0.1094 0 0.0833 0.4948
+interactions home golden years,0 0.2094 0.2199 0 0.0733 0.4974
+interactions home jumbo families,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home leisure buffs,0 0.2094 0.2199 0 0.0733 0.4974
+interactions home mature rustics,0 0.2094 0.2199 0 0.0733 0.4974
+interactions home mature wealth,0 0.3125 0.1094 0 0.0833 0.4948
+interactions home middling singles,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home mixed middlers,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home mixed singles,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home modest means,0 0.3125 0.1094 0 0.0833 0.4948
+interactions home our turn,0 0.3125 0.4375 0 0.0417 0.2083
+interactions home taking hold,0 0.6435 0.1329 0 0.0549 0.1688
+interactions home transition time,0 0.4869 0.1496 0 0.0903 0.2732
+interactions home true blues,0 0.3125 0.1094 0 0.0833 0.4948
+interactions workplace active elders,0 0.2581 0.6022 0 0.0376 0.1022
+interactions workplace aging upscale,0 0.4645 0.3613 0 0.0516 0.1226
+interactions workplace beginnings,0 0.6501 0.2984 0 0.0231 0.0284
+interactions workplace cash & careers,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace family focused,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace flush families,0 0.4645 0.3613 0 0.0516 0.1226
+interactions workplace flying solo,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace fortunes & families,0 0.4645 0.3613 0 0.0516 0.1226
+interactions workplace golden years,0 0.2581 0.6022 0 0.0376 0.1022
+interactions workplace jumbo families,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace leisure buffs,0 0.2581 0.6022 0 0.0376 0.1022
+interactions workplace mature rustics,0 0.2581 0.6022 0 0.0376 0.1022
+interactions workplace mature wealth,0 0.4645 0.3613 0 0.0516 0.1226
+interactions workplace middling singles,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace mixed middlers,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace mixed singles,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace modest means,0 0.4645 0.3613 0 0.0516 0.1226
+interactions workplace our turn,0 0.2338 0.7273 0 0.013 0.026
+interactions workplace taking hold,0 0.6501 0.2984 0 0.0231 0.0284
+interactions workplace transition time,0 0.5395 0.3684 0 0.0417 0.0504
+interactions workplace true blues,0 0.4645 0.3613 0 0.0516 0.1226
+work away active elders,0 0.8 0.0583 0.1125 0.0292 0
+work away aging upscale,0 0.9057 0.022 0.0472 0.0252 0
+work away beginnings,0 0.9715 0.0139 0.006 0.0086 0
+work away cash & careers,0 0.9471 0.0202 0.0144 0.0183 0
+work away family focused,0 0.9471 0.0202 0.0144 0.0183 0
+work away flush families,0 0.9057 0.022 0.0472 0.0252 0
+work away flying solo,0 0.9471 0.0202 0.0144 0.0183 0
+work away fortunes & families,0 0.9057 0.022 0.0472 0.0252 0
+work away golden years,0 0.8 0.0583 0.1125 0.0292 0
+work away jumbo families,0 0.9471 0.0202 0.0144 0.0183 0
+work away leisure buffs,0 0.8 0.0583 0.1125 0.0292 0
+work away mature rustics,0 0.8 0.0583 0.1125 0.0292 0
+work away mature wealth,0 0.9057 0.022 0.0472 0.0252 0
+work away middling singles,0 0.9471 0.0202 0.0144 0.0183 0
+work away mixed middlers,0 0.9471 0.0202 0.0144 0.0183 0
+work away mixed singles,0 0.9471 0.0202 0.0144 0.0183 0
+work away modest means,0 0.9057 0.022 0.0472 0.0252 0
+work away our turn,0 0.8372 0.0814 0.0698 0.0116 0
+work away taking hold,0 0.9715 0.0139 0.006 0.0086 0
+work away transition time,0 0.9471 0.0202 0.0144 0.0183 0
+work away true blues,0 0.9057 0.022 0.0472 0.0252 0
+work home active elders,0 0.5281 0.0693 0.2228 0.0231 0.1568
+work home aging upscale,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work home beginnings,0 0.9194 0.0237 0.017 0.0098 0.0301
+work home cash & careers,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home family focused,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home flush families,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work home flying solo,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home fortunes & families,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work home golden years,0 0.5281 0.0693 0.2228 0.0231 0.1568
+work home jumbo families,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home leisure buffs,0 0.5281 0.0693 0.2228 0.0231 0.1568
+work home mature rustics,0 0.5281 0.0693 0.2228 0.0231 0.1568
+work home mature wealth,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work home middling singles,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home mixed middlers,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home mixed singles,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home modest means,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work home our turn,0 0.6557 0.1148 0.1639 0.0109 0.0546
+work home taking hold,0 0.9194 0.0237 0.017 0.0098 0.0301
+work home transition time,0 0.8493 0.0326 0.0388 0.0197 0.0596
+work home true blues,0 0.6987 0.0306 0.1092 0.0233 0.1383
+work workplace active elders,0 0.6095 0.1778 0.1714 0.0111 0.0302
+work workplace aging upscale,0 0.8011 0.0779 0.0834 0.0111 0.0264
+work workplace beginnings,0 0.9263 0.0531 0.0114 0.0041 0.0051
+work workplace cash & careers,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace family focused,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace flush families,0 0.8011 0.0779 0.0834 0.0111 0.0264
+work workplace flying solo,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace fortunes & families,0 0.8011 0.0779 0.0834 0.0111 0.0264
+work workplace golden years,0 0.6095 0.1778 0.1714 0.0111 0.0302
+work workplace jumbo families,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace leisure buffs,0 0.6095 0.1778 0.1714 0.0111 0.0302
+work workplace mature rustics,0 0.6095 0.1778 0.1714 0.0111 0.0302
+work workplace mature wealth,0 0.8011 0.0779 0.0834 0.0111 0.0264
+work workplace middling singles,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace mixed middlers,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace mixed singles,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace modest means,0 0.8011 0.0779 0.0834 0.0111 0.0264
+work workplace our turn,0 0.6344 0.2467 0.1057 0.0044 0.0088
+work workplace taking hold,0 0.9263 0.0531 0.0114 0.0041 0.0051
+work workplace transition time,0 0.8794 0.0751 0.0268 0.0085 0.0103
+work workplace true blues,0 0.8011 0.0779 0.0834 0.0111 0.0264

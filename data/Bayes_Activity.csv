@@ -1,0 +1,295 @@
+DayofWeek.PartofDay.Segment,Commute.Entertainment.Fitness.Hygiene.Interactions.Work
+weekday p1 active elders,0 0.5497 0 0.2621 0.1881 0
+weekday p1 aging upscale,0.0177 0.1112 0.0028 0.0637 0.0381 0.7665
+weekday p1 beginnings,0.0165 0.1557 0 0.0594 0.0533 0.7152
+weekday p1 cash & careers,0.0177 0.1111 0.0043 0.0636 0.038 0.7654
+weekday p1 family focused,0.0152 0.0958 0.0029 0.0548 0.0393 0.7919
+weekday p1 flush families,0.0211 0.1108 0.0034 0.0634 0.0379 0.7634
+weekday p1 flying solo,0.0176 0.1107 0 0.0633 0.0455 0.7629
+weekday p1 fortunes & families,0.0733 0.4614 0.0118 0.264 0.1895 0
+weekday p1 golden years,0 0.16 0 0.061 0.0438 0.7351
+weekday p1 jumbo families,0.0212 0.0891 0 0.0765 0.0457 0.7675
+weekday p1 leisure buffs,0.0166 0.1673 0 0.0598 0.0358 0.7205
+weekday p1 mature rustics,0.0156 0.0787 0.0025 0.0563 0.0337 0.8133
+weekday p1 mature wealth,0.026 0.0871 0 0.0623 0.0745 0.7502
+weekday p1 middling singles,0.0257 0.1294 0.0028 0.0617 0.0369 0.7434
+weekday p1 mixed middlers,0.0172 0.13 0 0.062 0.0445 0.7464
+weekday p1 mixed singles,0.0125 0.0946 0 0.0451 0.0324 0.8153
+weekday p1 modest means,0.0174 0.1095 0 0.0626 0.0562 0.7543
+weekday p1 our turn,0.0173 0.1309 0 0.0624 0.0373 0.7519
+weekday p1 taking hold,0.0177 0.1112 0.0034 0.0636 0.038 0.7661
+weekday p1 transition time,0.0154 0.0967 0 0.0553 0.0331 0.7995
+weekday p1 true blues,0.0186 0.0701 0 0.0668 0.04 0.8046
+weekday p2 active elders,0 0.5294 0 0.1082 0.3624 0
+weekday p2 aging upscale,0.0036 0.0338 3e-04 0.0083 0.0231 0.931
+weekday p2 beginnings,0.0035 0.0493 0 0.0081 0.0337 0.9055
+weekday p2 cash & careers,0.0036 0.0338 4e-04 0.0083 0.0231 0.9308
+weekday p2 family focused,0.003 0.0284 3e-04 0.007 0.0233 0.9381
+weekday p2 flush families,0.0043 0.0337 3e-04 0.0083 0.0231 0.9302
+weekday p2 flying solo,0.0036 0.0336 0 0.0082 0.0276 0.9269
+weekday p2 fortunes & families,0.0486 0.4585 0.0039 0.1124 0.3766 0
+weekday p2 golden years,0 0.0498 0 0.0081 0.0273 0.9148
+weekday p2 jumbo families,0.0043 0.027 0 0.0099 0.0277 0.931
+weekday p2 leisure buffs,0.0035 0.053 0 0.0081 0.0227 0.9127
+weekday p2 mature rustics,0.003 0.0229 2e-04 0.007 0.0196 0.9472
+weekday p2 mature wealth,0.0053 0.0265 0 0.0081 0.0454 0.9146
+weekday p2 middling singles,0.0053 0.0402 3e-04 0.0082 0.0229 0.9231
+weekday p2 mixed middlers,0.0035 0.0401 0 0.0082 0.0274 0.9208
+weekday p2 mixed singles,0.0024 0.0274 0 0.0056 0.0188 0.9457
+weekday p2 modest means,0.0035 0.0334 0 0.0082 0.0343 0.9206
+weekday p2 our turn,0.0036 0.0403 0 0.0082 0.023 0.925
+weekday p2 taking hold,0.0036 0.0338 3e-04 0.0083 0.0231 0.9309
+weekday p2 transition time,0.003 0.0285 0 0.007 0.0195 0.942
+weekday p2 true blues,0.0036 0.0205 0 0.0084 0.0234 0.944
+weekday p3 active elders,0 0.4773 0 0.0325 0.4901 0
+weekday p3 aging upscale,0.003 0.038 1e-04 0.0031 0.039 0.9167
+weekday p3 beginnings,0.0029 0.0549 0 0.003 0.0564 0.8828
+weekday p3 cash & careers,0.003 0.038 1e-04 0.0031 0.039 0.9167
+weekday p3 family focused,0.0025 0.0319 1e-04 0.0026 0.0393 0.9235
+weekday p3 flush families,0.0036 0.038 1e-04 0.0031 0.039 0.9162
+weekday p3 flying solo,0.003 0.0377 0 0.0031 0.0465 0.9097
+weekday p3 fortunes & families,0.0332 0.4174 0.0011 0.0341 0.5143 0
+weekday p3 golden years,0 0.0557 0 0.003 0.0457 0.8955
+weekday p3 jumbo families,0.0036 0.0304 0 0.0037 0.0468 0.9155
+weekday p3 leisure buffs,0.003 0.0595 0 0.003 0.0382 0.8964
+weekday p3 mature rustics,0.0026 0.0259 1e-04 0.0026 0.0332 0.9357
+weekday p3 mature wealth,0.0044 0.0294 0 0.003 0.0756 0.8876
+weekday p3 middling singles,0.0045 0.0452 1e-04 0.0031 0.0387 0.9085
+weekday p3 mixed middlers,0.003 0.0449 0 0.0031 0.0461 0.9029
+weekday p3 mixed singles,0.002 0.0309 0 0.0021 0.0318 0.9331
+weekday p3 modest means,0.003 0.0373 0 0.003 0.0574 0.8993
+weekday p3 our turn,0.003 0.0453 0 0.0031 0.0387 0.9099
+weekday p3 taking hold,0.003 0.038 1e-04 0.0031 0.039 0.9167
+weekday p3 transition time,0.0026 0.0321 0 0.0026 0.033 0.9297
+weekday p3 true blues,0.0031 0.0232 0 0.0032 0.0396 0.931
+weekday p4 active elders,0 0.7266 0 0.0247 0.2487 0
+weekday p4 aging upscale,0.0056 0.0848 5e-04 0.0035 0.029 0.8766
+weekday p4 beginnings,0.0053 0.1204 0 0.0033 0.0412 0.8298
+weekday p4 cash & careers,0.0056 0.0848 8e-04 0.0035 0.029 0.8763
+weekday p4 family focused,0.0048 0.0718 6e-04 0.0029 0.0295 0.8905
+weekday p4 flush families,0.0067 0.0847 7e-04 0.0035 0.029 0.8755
+weekday p4 flying solo,0.0056 0.0844 0 0.0034 0.0346 0.872
+weekday p4 fortunes & families,0.0434 0.6561 0.0042 0.0268 0.2695 0
+weekday p4 golden years,0 0.1221 0 0.0033 0.0334 0.8412
+weekday p4 jumbo families,0.0068 0.0685 0 0.0042 0.0352 0.8853
+weekday p4 leisure buffs,0.0053 0.1292 0 0.0033 0.0276 0.8346
+weekday p4 mature rustics,0.0048 0.0586 5e-04 0.003 0.0251 0.9081
+weekday p4 mature wealth,0.0083 0.0669 0 0.0034 0.0572 0.8642
+weekday p4 middling singles,0.0083 0.0998 5e-04 0.0034 0.0285 0.8596
+weekday p4 mixed middlers,0.0055 0.0995 0 0.0034 0.0341 0.8575
+weekday p4 mixed singles,0.0038 0.0697 0 0.0024 0.0238 0.9003
+weekday p4 modest means,0.0055 0.0836 0 0.0034 0.0429 0.8645
+weekday p4 our turn,0.0055 0.1001 0 0.0034 0.0286 0.8624
+weekday p4 taking hold,0.0056 0.0848 7e-04 0.0035 0.029 0.8765
+weekday p4 transition time,0.0048 0.0722 0 0.003 0.0247 0.8954
+weekday p4 true blues,0.0058 0.0527 0 0.0036 0.0301 0.9078
+weekday p5 active elders,0 0.8441 0 0.0115 0.1444 0
+weekday p5 aging upscale,0.0047 0.4475 0.0011 0.0073 0.0766 0.4627
+weekday p5 beginnings,0.0038 0.5324 0 0.0058 0.0911 0.3669
+weekday p5 cash & careers,0.0047 0.4473 0.0017 0.0073 0.0765 0.4624
+weekday p5 family focused,0.0043 0.4039 0.0012 0.0066 0.0829 0.501
+weekday p5 flush families,0.0057 0.447 0.0014 0.0073 0.0765 0.4621
+weekday p5 flying solo,0.0047 0.4413 0 0.0072 0.0906 0.4562
+weekday p5 fortunes & families,0.0086 0.8098 0.0021 0.0132 0.1663 0
+weekday p5 golden years,0 0.5444 0 0.0059 0.0745 0.3752
+weekday p5 jumbo families,0.0061 0.3862 0 0.0095 0.0991 0.499
+weekday p5 leisure buffs,0.0037 0.565 0 0.0058 0.0604 0.365
+weekday p5 mature rustics,0.0047 0.357 0.0011 0.0073 0.0764 0.5535
+weekday p5 mature wealth,0.0072 0.3623 0 0.0074 0.155 0.4681
+weekday p5 middling singles,0.0065 0.4919 0.001 0.0067 0.0701 0.4237
+weekday p5 mixed middlers,0.0043 0.4866 0 0.0066 0.0833 0.4192
+weekday p5 mixed singles,0.0036 0.4023 0 0.0055 0.0688 0.5198
+weekday p5 modest means,0.0046 0.4315 0 0.0071 0.1108 0.4461
+weekday p5 our turn,0.0044 0.4935 0 0.0067 0.0704 0.4251
+weekday p5 taking hold,0.0047 0.4474 0.0014 0.0073 0.0766 0.4625
+weekday p5 transition time,0.0043 0.4101 0 0.0067 0.0702 0.5087
+weekday p5 true blues,0.0058 0.3275 0 0.0089 0.0934 0.5643
+weekday p6 active elders,0 0.8885 0 0.0101 0.1014 0
+weekday p6 aging upscale,0.0026 0.5855 8e-04 0.008 0.0668 0.3363
+weekday p6 beginnings,0.002 0.6627 0 0.006 0.0756 0.2537
+weekday p6 cash & careers,0.0026 0.5853 0.0012 0.008 0.0668 0.3361
+weekday p6 family focused,0.0024 0.5418 9e-04 0.0074 0.0742 0.3734
+weekday p6 flush families,0.0031 0.5851 0.001 0.008 0.0668 0.336
+weekday p6 flying solo,0.0026 0.5783 0 0.0079 0.0792 0.3321
+weekday p6 fortunes & families,0.0038 0.8648 0.0012 0.0118 0.1184 0
+weekday p6 golden years,0 0.6742 0 0.0061 0.0615 0.2581
+weekday p6 jumbo families,0.0035 0.5219 0 0.0107 0.0893 0.3747
+weekday p6 leisure buffs,0.0019 0.6937 0 0.0059 0.0495 0.249
+weekday p6 mature rustics,0.0027 0.493 9e-04 0.0084 0.0703 0.4247
+weekday p6 mature wealth,0.0041 0.493 0 0.0084 0.1406 0.3539
+weekday p6 middling singles,0.0035 0.6283 7e-04 0.0071 0.0597 0.3007
+weekday p6 mixed middlers,0.0023 0.622 0 0.0071 0.071 0.2977
+weekday p6 mixed singles,0.002 0.5414 0 0.0061 0.0618 0.3887
+weekday p6 modest means,0.0025 0.5671 0 0.0077 0.097 0.3257
+weekday p6 our turn,0.0023 0.6294 0 0.0071 0.0598 0.3012
+weekday p6 taking hold,0.0026 0.5854 0.001 0.008 0.0668 0.3362
+weekday p6 transition time,0.0024 0.5491 0 0.0075 0.0626 0.3784
+weekday p6 true blues,0.0034 0.4593 0 0.0104 0.0873 0.4396
+weekday p7 active elders,0 0.93 0 0.0063 0.0637 0
+weekday p7 aging upscale,7e-04 0.8468 1e-04 0.0069 0.058 0.0875
+weekday p7 beginnings,5e-04 0.8746 0 0.0048 0.0599 0.0603
+weekday p7 cash & careers,7e-04 0.8468 1e-04 0.0069 0.058 0.0875
+weekday p7 family focused,7e-04 0.8229 1e-04 0.0067 0.0676 0.1021
+weekday p7 flush families,8e-04 0.8467 1e-04 0.0069 0.058 0.0875
+weekday p7 flying solo,7e-04 0.8372 0 0.0068 0.0688 0.0865
+weekday p7 fortunes & families,7e-04 0.9164 1e-04 0.0075 0.0753 0
+weekday p7 golden years,0 0.8856 0 0.0048 0.0485 0.061
+weekday p7 jumbo families,0.001 0.803 0 0.0098 0.0825 0.1038
+weekday p7 leisure buffs,4e-04 0.8985 0 0.0046 0.0384 0.058
+weekday p7 mature rustics,8e-04 0.7988 1e-04 0.0082 0.0683 0.1239
+weekday p7 mature wealth,0.0011 0.7622 0 0.0078 0.1304 0.0985
+weekday p7 middling singles,9e-04 0.8688 1e-04 0.0059 0.0496 0.0748
+weekday p7 mixed middlers,6e-04 0.8605 0 0.0059 0.0589 0.0741
+weekday p7 mixed singles,5e-04 0.8298 0 0.0057 0.0568 0.1072
+weekday p7 modest means,7e-04 0.823 0 0.0067 0.0845 0.0851
+weekday p7 our turn,6e-04 0.8691 0 0.0059 0.0496 0.0749
+weekday p7 taking hold,7e-04 0.8468 1e-04 0.0069 0.058 0.0875
+weekday p7 transition time,7e-04 0.8323 0 0.0068 0.057 0.1032
+weekday p7 true blues,0.001 0.7684 0 0.0105 0.0877 0.1324
+weekend p1 active elders,0 0.5808 0 0.2034 0.2159 0
+weekend p1 aging upscale,0.0106 0.2976 0.0078 0.125 0.1106 0.4484
+weekend p1 beginnings,0.0088 0.3731 0 0.1045 0.1387 0.3748
+weekend p1 cash & careers,0.0105 0.2964 0.0117 0.1245 0.1102 0.4466
+weekend p1 family focused,0.0095 0.2673 0.0085 0.1123 0.1192 0.4833
+weekend p1 flush families,0.0126 0.2965 0.0094 0.1246 0.1102 0.4467
+weekend p1 flying solo,0.0104 0.2934 0 0.1233 0.1309 0.4421
+weekend p1 fortunes & families,0.0184 0.5186 0.0137 0.2179 0.2314 0
+weekend p1 golden years,0 0.3873 0 0.1085 0.1152 0.3891
+weekend p1 jumbo families,0.0129 0.2424 0 0.1528 0.1352 0.4567
+weekend p1 leisure buffs,0.009 0.4067 0 0.1068 0.0945 0.383
+weekend p1 mature rustics,0.0103 0.2311 0.0076 0.1214 0.1074 0.5223
+weekend p1 mature wealth,0.0151 0.227 0 0.1192 0.211 0.4276
+weekend p1 middling singles,0.0149 0.3353 0.0074 0.1174 0.1039 0.4211
+weekend p1 mixed middlers,0.0098 0.3325 0 0.1164 0.1236 0.4176
+weekend p1 mixed singles,0.0081 0.2751 0 0.0963 0.1023 0.5182
+weekend p1 modest means,0.0101 0.2841 0 0.1194 0.1584 0.4281
+weekend p1 our turn,0.0101 0.3395 0 0.1189 0.1052 0.4264
+weekend p1 taking hold,0.0106 0.2971 0.0094 0.1248 0.1104 0.4477
+weekend p1 transition time,0.0098 0.275 0 0.1156 0.1022 0.4974
+weekend p1 true blues,0.0121 0.2045 0 0.1432 0.1267 0.5135
+weekend p2 active elders,0 0.5281 0 0.0793 0.3926 0
+weekend p2 aging upscale,0.003 0.1253 0.0011 0.0226 0.0931 0.755
+weekend p2 beginnings,0.0027 0.1696 0 0.0204 0.1261 0.6813
+weekend p2 cash & careers,0.003 0.1252 0.0017 0.0225 0.0931 0.7546
+weekend p2 family focused,0.0025 0.1071 0.0011 0.0193 0.0955 0.7745
+weekend p2 flush families,0.0036 0.1252 0.0013 0.0225 0.0931 0.7544
+weekend p2 flying solo,0.0029 0.1231 0 0.0222 0.1098 0.742
+weekend p2 fortunes & families,0.0113 0.4751 0.0042 0.0856 0.4239 0
+weekend p2 golden years,0 0.1744 0 0.0209 0.1037 0.7009
+weekend p2 jumbo families,0.0036 0.1004 0 0.0271 0.112 0.7568
+weekend p2 leisure buffs,0.0028 0.1866 0 0.021 0.0867 0.7029
+weekend p2 mature rustics,0.0026 0.089 0.001 0.02 0.0827 0.8046
+weekend p2 mature wealth,0.0042 0.0938 0 0.0211 0.1743 0.7066
+weekend p2 middling singles,0.0043 0.1464 0.0011 0.022 0.0907 0.7355
+weekend p2 mixed middlers,0.0028 0.1442 0 0.0216 0.1072 0.7242
+weekend p2 mixed singles,0.0021 0.1058 0 0.0159 0.0787 0.7975
+weekend p2 modest means,0.0028 0.1198 0 0.0216 0.1336 0.7222
+weekend p2 our turn,0.0029 0.1468 0 0.022 0.0909 0.7373
+weekend p2 taking hold,0.003 0.1252 0.0013 0.0226 0.0931 0.7548
+weekend p2 transition time,0.0026 0.1089 0 0.0196 0.081 0.7879
+weekend p2 true blues,0.0031 0.0792 0 0.0238 0.0982 0.7957
+weekend p3 active elders,0 0.4618 0 0.0231 0.5151 0
+weekend p3 aging upscale,0.0024 0.1339 4e-04 0.008 0.1493 0.7061
+weekend p3 beginnings,0.0021 0.176 0 0.007 0.1962 0.6187
+weekend p3 cash & careers,0.0024 0.1338 5e-04 0.008 0.1493 0.7059
+weekend p3 family focused,0.002 0.1143 4e-04 0.0069 0.153 0.7235
+weekend p3 flush families,0.0029 0.1338 4e-04 0.008 0.1492 0.7057
+weekend p3 flying solo,0.0023 0.13 0 0.0078 0.174 0.6858
+weekend p3 fortunes & families,0.0073 0.4134 0.0011 0.0248 0.5533 0
+weekend p3 golden years,0 0.1835 0 0.0073 0.1638 0.6454
+weekend p3 jumbo families,0.0028 0.1066 0 0.0096 0.1783 0.7027
+weekend p3 leisure buffs,0.0022 0.1983 0 0.0074 0.1382 0.6538
+weekend p3 mature rustics,0.0021 0.0961 3e-04 0.0072 0.134 0.7603
+weekend p3 mature wealth,0.0032 0.0953 0 0.0072 0.2658 0.6285
+weekend p3 middling singles,0.0035 0.1563 3e-04 0.0078 0.1452 0.6869
+weekend p3 mixed middlers,0.0023 0.1521 0 0.0076 0.1696 0.6684
+weekend p3 mixed singles,0.0017 0.114 0 0.0057 0.1271 0.7515
+weekend p3 modest means,0.0022 0.1246 0 0.0075 0.2085 0.6572
+weekend p3 our turn,0.0023 0.1565 0 0.0078 0.1455 0.6879
+weekend p3 taking hold,0.0024 0.1339 4e-04 0.008 0.1493 0.706
+weekend p3 transition time,0.0021 0.1173 0 0.007 0.1309 0.7427
+weekend p3 true blues,0.0025 0.0849 0 0.0085 0.1578 0.7463
+weekend p4 active elders,0 0.7159 0 0.0179 0.2662 0
+weekend p4 aging upscale,0.004 0.2715 0.0018 0.0081 0.1009 0.6136
+weekend p4 beginnings,0.0034 0.3438 0 0.0069 0.1278 0.5181
+weekend p4 cash & careers,0.004 0.2712 0.0027 0.0081 0.1008 0.6131
+weekend p4 family focused,0.0035 0.2375 0.0019 0.0071 0.1059 0.6441
+weekend p4 flush families,0.0048 0.2712 0.0021 0.0081 0.1008 0.6129
+weekend p4 flying solo,0.0039 0.2666 0 0.008 0.1189 0.6026
+weekend p4 fortunes & families,0.0099 0.6678 0.0044 0.02 0.2979 0
+weekend p4 golden years,0 0.3541 0 0.0071 0.1053 0.5335
+weekend p4 jumbo families,0.005 0.2247 0 0.0101 0.1253 0.6349
+weekend p4 leisure buffs,0.0035 0.3741 0 0.007 0.0869 0.5285
+weekend p4 mature rustics,0.0038 0.2033 0.0017 0.0076 0.0945 0.6892
+weekend p4 mature wealth,0.0058 0.2075 0 0.0078 0.1928 0.5862
+weekend p4 middling singles,0.0057 0.3084 0.0017 0.0077 0.0955 0.5809
+weekend p4 mixed middlers,0.0037 0.3037 0 0.0076 0.1129 0.5721
+weekend p4 mixed singles,0.0029 0.2362 0 0.0059 0.0878 0.6672
+weekend p4 modest means,0.0038 0.2589 0 0.0078 0.1444 0.5852
+weekend p4 our turn,0.0038 0.3095 0 0.0077 0.0959 0.583
+weekend p4 taking hold,0.004 0.2714 0.0021 0.0081 0.1009 0.6134
+weekend p4 transition time,0.0036 0.2422 0 0.0073 0.09 0.6569
+weekend p4 true blues,0.0045 0.1831 0 0.0092 0.1134 0.6898
+weekend p5 active elders,0 0.8362 0 0.0084 0.1554 0
+weekend p5 aging upscale,0.0017 0.6998 0.0018 0.0084 0.1301 0.1582
+weekend p5 beginnings,0.0012 0.7429 0 0.0059 0.1381 0.1119
+weekend p5 cash & careers,0.0017 0.6992 0.0028 0.0084 0.13 0.158
+weekend p5 family focused,0.0016 0.6614 0.0021 0.0079 0.1475 0.1794
+weekend p5 flush families,0.002 0.6993 0.0022 0.0084 0.13 0.1581
+weekend p5 flying solo,0.0016 0.6833 0 0.0082 0.1524 0.1545
+weekend p5 fortunes & families,0.0019 0.8064 0.0021 0.0097 0.1799 0
+weekend p5 golden years,0 0.7649 0 0.0061 0.1137 0.1153
+weekend p5 jumbo families,0.0022 0.6317 0 0.0114 0.1761 0.1785
+weekend p5 leisure buffs,0.0012 0.7896 0 0.0059 0.0917 0.1116
+weekend p5 mature rustics,0.0019 0.6279 0.0021 0.0094 0.1459 0.2129
+weekend p5 mature wealth,0.0025 0.566 0 0.0085 0.263 0.1599
+weekend p5 middling singles,0.0022 0.7361 0.0016 0.0074 0.114 0.1387
+weekend p5 mixed middlers,0.0014 0.7214 0 0.0072 0.1341 0.1359
+weekend p5 mixed singles,0.0013 0.6755 0 0.0068 0.1256 0.1909
+weekend p5 modest means,0.0016 0.6582 0 0.0079 0.1835 0.1488
+weekend p5 our turn,0.0015 0.7379 0 0.0074 0.1143 0.139
+weekend p5 taking hold,0.0017 0.6996 0.0022 0.0084 0.13 0.1581
+weekend p5 transition time,0.0016 0.6796 0 0.0082 0.1263 0.1843
+weekend p5 true blues,0.0023 0.5846 0 0.0117 0.1811 0.2202
+weekend p6 active elders,0 0.8832 0 0.0074 0.1094 0
+weekend p6 aging upscale,8e-04 0.7924 0.0012 0.0079 0.0982 0.0995
+weekend p6 beginnings,5e-04 0.8231 0 0.0055 0.102 0.0689
+weekend p6 cash & careers,8e-04 0.792 0.0017 0.0079 0.0981 0.0995
+weekend p6 family focused,8e-04 0.7621 0.0013 0.0076 0.1133 0.1148
+weekend p6 flush families,9e-04 0.7921 0.0014 0.0079 0.0982 0.0995
+weekend p6 flying solo,8e-04 0.778 0 0.0078 0.1157 0.0977
+weekend p6 fortunes & families,9e-04 0.8612 0.0013 0.0086 0.1281 0
+weekend p6 golden years,0 0.8407 0 0.0056 0.0833 0.0704
+weekend p6 jumbo families,0.0011 0.7357 0 0.011 0.1367 0.1155
+weekend p6 leisure buffs,5e-04 0.86 0 0.0054 0.0666 0.0675
+weekend p6 mature rustics,9e-04 0.7359 0.0013 0.0092 0.114 0.1386
+weekend p6 mature wealth,0.0012 0.6752 0 0.0084 0.2092 0.106
+weekend p6 middling singles,0.001 0.8205 0.001 0.0068 0.0847 0.0859
+weekend p6 mixed middlers,7e-04 0.8079 0 0.0067 0.1001 0.0845
+weekend p6 mixed singles,6e-04 0.7752 0 0.0065 0.0961 0.1217
+weekend p6 modest means,7e-04 0.7562 0 0.0076 0.1406 0.095
+weekend p6 our turn,7e-04 0.8216 0 0.0069 0.0848 0.086
+weekend p6 taking hold,8e-04 0.7922 0.0014 0.0079 0.0982 0.0995
+weekend p6 transition time,8e-04 0.7778 0 0.0078 0.0964 0.1172
+weekend p6 true blues,0.0011 0.6973 0 0.0116 0.144 0.1459
+weekend p7 active elders,0 0.9265 0 0.0046 0.0689 0
+weekend p7 aging upscale,2e-04 0.9064 1e-04 0.0054 0.0674 0.0205
+weekend p7 beginnings,1e-04 0.9145 0 0.0037 0.068 0.0138
+weekend p7 cash & careers,2e-04 0.9064 1e-04 0.0054 0.0674 0.0205
+weekend p7 family focused,2e-04 0.8908 1e-04 0.0053 0.0795 0.0242
+weekend p7 flush families,2e-04 0.9064 1e-04 0.0054 0.0674 0.0205
+weekend p7 flying solo,2e-04 0.8945 0 0.0054 0.0798 0.0202
+weekend p7 fortunes & families,2e-04 0.9128 1e-04 0.0055 0.0814 0
+weekend p7 golden years,0 0.9272 0 0.0037 0.0551 0.014
+weekend p7 jumbo families,2e-04 0.8703 0 0.0078 0.0971 0.0246
+weekend p7 leisure buffs,1e-04 0.9394 0 0.0035 0.0437 0.0133
+weekend p7 mature rustics,2e-04 0.8813 1e-04 0.0066 0.0819 0.0299
+weekend p7 mature wealth,3e-04 0.8184 0 0.0061 0.1521 0.0231
+weekend p7 middling singles,2e-04 0.9207 1e-04 0.0046 0.057 0.0173
+weekend p7 mixed middlers,1e-04 0.9105 0 0.0046 0.0677 0.0171
+weekend p7 mixed singles,1e-04 0.9027 0 0.0045 0.0671 0.0255
+weekend p7 modest means,2e-04 0.877 0 0.0053 0.0978 0.0198
+weekend p7 our turn,1e-04 0.9209 0 0.0046 0.0571 0.0173
+weekend p7 taking hold,2e-04 0.9064 1e-04 0.0054 0.0674 0.0205
+weekend p7 transition time,2e-04 0.9028 0 0.0054 0.0671 0.0245
+weekend p7 true blues,3e-04 0.8533 0 0.0085 0.1057 0.0321
